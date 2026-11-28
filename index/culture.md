@@ -1,6 +1,6 @@
 # Culture
 
-48 episodes
+49 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -52,3 +52,4 @@
 | 184 | [Claude Duet Is Here! (Better than Grok Bot?)](../transcripts/2026/184-claude-duet-is-here-better-than-grok-bot.md) | Peter Yang | 2026-10-21 |
 | 188 | [Gemini 4 Changed How Google Builds Products | Jaclyn Konzelmann](../transcripts/2026/188-gemini-4-changed-how-google-builds-products-jaclyn-konzelmann.md) | Jaclyn Konzelmann | 2026-11-01 |
 | 191 | [OpenAI VP: How AI Changed My Family’s Fight Against Cancer | Ashley Alexander](../transcripts/2026/191-openai-vp-how-ai-changed-my-familys-fight-against-cancer-ashley-alexander.md) | Ashley Alexander | 2026-11-08 |
+| 197 | [What Should Engineers Do When AI Writes All the Code | Charles Lamanna (EVP Microsoft)](../transcripts/2026/197-what-should-engineers-do-when-ai-writes-all-the-code-charles-lamanna-evp.md) | Charles Lamanna | 2026-11-22 |

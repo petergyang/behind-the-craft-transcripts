@@ -1,6 +1,6 @@
 # Big Tech
 
-35 episodes
+36 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -39,3 +39,4 @@
 | 183 | [How to Edit YouTube Shorts With AI (Free Skill)](../transcripts/2026/183-how-to-edit-youtube-shorts-with-ai-free-skill.md) | Peter Yang | 2026-10-21 |
 | 188 | [Gemini 4 Changed How Google Builds Products | Jaclyn Konzelmann](../transcripts/2026/188-gemini-4-changed-how-google-builds-products-jaclyn-konzelmann.md) | Jaclyn Konzelmann | 2026-11-01 |
 | 196 | [I Tested Gemini 4 Neon vs Claude Opus 5.5 (Full Breakdown)](../transcripts/2026/196-i-tested-gemini-4-neon-vs-claude-opus-5-5-full-breakdown.md) | Peter Yang | 2026-11-19 |
+| 198 | [Learn 95% of Google Antigravity in 17 Minutes (with Gemini 4 Neon)](../transcripts/2026/198-learn-95-of-google-antigravity-in-17-minutes-with-gemini-4-neon.md) | Peter Yang | 2026-11-24 |

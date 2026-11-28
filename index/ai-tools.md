@@ -1,6 +1,6 @@
 # AI Tools
 
-85 episodes
+87 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -89,3 +89,5 @@
 | 194 | [Full Tutorial: How to Fix AI Slop with Claude Design in 40 Minutes | Nate Parrott](../transcripts/2026/194-full-tutorial-how-to-fix-ai-slop-with-claude-design-in-40-minutes-nate-parrott.md) | Nate Parrott | 2026-11-15 |
 | 195 | [I Tested Astra 6.2 vs Fable 5.2 vs Gemini 4 (Full Breakdown)](../transcripts/2026/195-i-tested-astra-6-2-vs-fable-5-2-vs-gemini-4-full-breakdown.md) | Peter Yang | 2026-11-18 |
 | 196 | [I Tested Gemini 4 Neon vs Claude Opus 5.5 (Full Breakdown)](../transcripts/2026/196-i-tested-gemini-4-neon-vs-claude-opus-5-5-full-breakdown.md) | Peter Yang | 2026-11-19 |
+| 197 | [What Should Engineers Do When AI Writes All the Code | Charles Lamanna (EVP Microsoft)](../transcripts/2026/197-what-should-engineers-do-when-ai-writes-all-the-code-charles-lamanna-evp.md) | Charles Lamanna | 2026-11-22 |
+| 198 | [Learn 95% of Google Antigravity in 17 Minutes (with Gemini 4 Neon)](../transcripts/2026/198-learn-95-of-google-antigravity-in-17-minutes-with-gemini-4-neon.md) | Peter Yang | 2026-11-24 |

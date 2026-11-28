@@ -1,6 +1,6 @@
 # Leadership
 
-124 episodes
+126 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -128,3 +128,5 @@
 | 190 | [My Mom Has Cancer Again. Here’s How I’m Using AI to Fight It](../transcripts/2026/190-my-mom-has-cancer-again-heres-how-im-using-ai-to-fight-it.md) | Peter Yang | 2026-11-04 |
 | 191 | [OpenAI VP: How AI Changed My Family’s Fight Against Cancer | Ashley Alexander](../transcripts/2026/191-openai-vp-how-ai-changed-my-familys-fight-against-cancer-ashley-alexander.md) | Ashley Alexander | 2026-11-08 |
 | 193 | [When To Use Fable 5.2 or Opus in Claude Code (Full Tutorial)](../transcripts/2026/193-when-to-use-fable-5-2-or-opus-in-claude-code-full-tutorial.md) | Peter Yang | 2026-11-11 |
+| 197 | [What Should Engineers Do When AI Writes All the Code | Charles Lamanna (EVP Microsoft)](../transcripts/2026/197-what-should-engineers-do-when-ai-writes-all-the-code-charles-lamanna-evp.md) | Charles Lamanna | 2026-11-22 |
+| 198 | [Learn 95% of Google Antigravity in 17 Minutes (with Gemini 4 Neon)](../transcripts/2026/198-learn-95-of-google-antigravity-in-17-minutes-with-gemini-4-neon.md) | Peter Yang | 2026-11-24 |
