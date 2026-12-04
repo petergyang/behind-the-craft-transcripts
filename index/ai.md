@@ -1,6 +1,6 @@
 # AI
 
-168 episodes
+170 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -172,3 +172,5 @@
 | 196 | [I Tested Gemini 4 Neon vs Claude Opus 5.5 (Full Breakdown)](../transcripts/2026/196-i-tested-gemini-4-neon-vs-claude-opus-5-5-full-breakdown.md) | Peter Yang | 2026-11-19 |
 | 197 | [What Should Engineers Do When AI Writes All the Code | Charles Lamanna (EVP Microsoft)](../transcripts/2026/197-what-should-engineers-do-when-ai-writes-all-the-code-charles-lamanna-evp.md) | Charles Lamanna | 2026-11-22 |
 | 198 | [Learn 95% of Google Antigravity in 17 Minutes (with Gemini 4 Neon)](../transcripts/2026/198-learn-95-of-google-antigravity-in-17-minutes-with-gemini-4-neon.md) | Peter Yang | 2026-11-24 |
+| 199 | [Inside Snowflake's 2,500-Engineer AI Software Factory | Vivek Raghunathan](../transcripts/2026/199-inside-snowflakes-2-500-engineer-ai-software-factory-vivek-raghunathan.md) | Vivek Raghunathan | 2026-11-29 |
+| 200 | [Full Tutorial: Build Your Own Claude Apps in 16 Minutes (6 Real Examples)](../transcripts/2026/200-full-tutorial-build-your-own-claude-apps-in-16-minutes-6-real-examples.md) | Peter Yang | 2026-11-30 |

@@ -1,6 +1,6 @@
 # Product Management
 
-89 episodes
+91 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -93,3 +93,5 @@
 | 190 | [My Mom Has Cancer Again. Here’s How I’m Using AI to Fight It](../transcripts/2026/190-my-mom-has-cancer-again-heres-how-im-using-ai-to-fight-it.md) | Peter Yang | 2026-11-04 |
 | 191 | [OpenAI VP: How AI Changed My Family’s Fight Against Cancer | Ashley Alexander](../transcripts/2026/191-openai-vp-how-ai-changed-my-familys-fight-against-cancer-ashley-alexander.md) | Ashley Alexander | 2026-11-08 |
 | 194 | [Full Tutorial: How to Fix AI Slop with Claude Design in 40 Minutes | Nate Parrott](../transcripts/2026/194-full-tutorial-how-to-fix-ai-slop-with-claude-design-in-40-minutes-nate-parrott.md) | Nate Parrott | 2026-11-15 |
+| 199 | [Inside Snowflake's 2,500-Engineer AI Software Factory | Vivek Raghunathan](../transcripts/2026/199-inside-snowflakes-2-500-engineer-ai-software-factory-vivek-raghunathan.md) | Vivek Raghunathan | 2026-11-29 |
+| 200 | [Full Tutorial: Build Your Own Claude Apps in 16 Minutes (6 Real Examples)](../transcripts/2026/200-full-tutorial-build-your-own-claude-apps-in-16-minutes-6-real-examples.md) | Peter Yang | 2026-11-30 |
