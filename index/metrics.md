@@ -1,6 +1,6 @@
 # Metrics
 
-15 episodes
+16 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -19,3 +19,4 @@
 | 168 | [Stop Building AI Agents. Build AI Employees Instead (Live Demo) | Pedro Franceschi](../transcripts/2026/168-stop-building-ai-agents-build-ai-employees-instead-live-demo-pedro-franceschi.md) | Pedro Franceschi | 2026-09-13 |
 | 180 | [Grok Bot Just Got a Massive Upgrade (It’s Scary Good)](../transcripts/2026/180-grok-bot-just-got-a-massive-upgrade-its-scary-good.md) | Peter Yang | 2026-10-12 |
 | 195 | [I Tested Astra 6.2 vs Fable 5.2 vs Gemini 4 (Full Breakdown)](../transcripts/2026/195-i-tested-astra-6-2-vs-fable-5-2-vs-gemini-4-full-breakdown.md) | Peter Yang | 2026-11-18 |
+| 201 | [How I Built the Most AI-Pilled Company in the World | Jacob Sansbury](../transcripts/2026/201-how-i-built-the-most-ai-pilled-company-in-the-world-jacob-sansbury.md) | Jacob Sansbury | 2026-12-06 |

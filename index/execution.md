@@ -1,6 +1,6 @@
 # Execution
 
-85 episodes
+87 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -89,3 +89,5 @@
 | 198 | [Learn 95% of Google Antigravity in 17 Minutes (with Gemini 4 Neon)](../transcripts/2026/198-learn-95-of-google-antigravity-in-17-minutes-with-gemini-4-neon.md) | Peter Yang | 2026-11-24 |
 | 199 | [Inside Snowflake's 2,500-Engineer AI Software Factory | Vivek Raghunathan](../transcripts/2026/199-inside-snowflakes-2-500-engineer-ai-software-factory-vivek-raghunathan.md) | Vivek Raghunathan | 2026-11-29 |
 | 200 | [Full Tutorial: Build Your Own Claude Apps in 16 Minutes (6 Real Examples)](../transcripts/2026/200-full-tutorial-build-your-own-claude-apps-in-16-minutes-6-real-examples.md) | Peter Yang | 2026-11-30 |
+| 202 | [Nano Banana 3 is Here: Everything You Need to Know in 9 Minutes](../transcripts/2026/202-nano-banana-3-is-here-everything-you-need-to-know-in-9-minutes.md) | Peter Yang | 2026-12-08 |
+| 203 | [Claude Explore and Profiles Are Here! Everything You Need to Know in 20 Min](../transcripts/2026/203-claude-explore-and-profiles-are-here-everything-you-need-to-know-in-20-min.md) | Peter Yang | 2026-12-09 |

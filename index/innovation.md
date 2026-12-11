@@ -1,6 +1,6 @@
 # Innovation
 
-8 episodes
+9 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -12,3 +12,4 @@
 | 160 | [How I Make Videos for 1.5M+ Followers With Codex | Riley Brown](../transcripts/2026/160-how-i-make-videos-for-1-5m-followers-with-codex-riley-brown.md) | Riley Brown | 2026-08-16 |
 | 175 | [Sonnet 5.5 is Here! It's Insane at Making Videos (7 Incredible Examples)](../transcripts/2026/175-sonnet-5-5-is-here-its-insane-at-making-videos-7-incredible-examples.md) | Peter Yang | 2026-09-28 |
 | 193 | [When To Use Fable 5.2 or Opus in Claude Code (Full Tutorial)](../transcripts/2026/193-when-to-use-fable-5-2-or-opus-in-claude-code-full-tutorial.md) | Peter Yang | 2026-11-11 |
+| 203 | [Claude Explore and Profiles Are Here! Everything You Need to Know in 20 Min](../transcripts/2026/203-claude-explore-and-profiles-are-here-everything-you-need-to-know-in-20-min.md) | Peter Yang | 2026-12-09 |

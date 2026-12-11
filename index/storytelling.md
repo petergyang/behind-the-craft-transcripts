@@ -1,6 +1,6 @@
 # Storytelling
 
-38 episodes
+39 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -42,3 +42,4 @@
 | 186 | [How to Make Amazing Videos with Claude and HyperFrames | Jake Moran](../transcripts/2026/186-how-to-make-amazing-videos-with-claude-and-hyperframes-jake-moran.md) | Jake Moran | 2026-10-25 |
 | 195 | [I Tested Astra 6.2 vs Fable 5.2 vs Gemini 4 (Full Breakdown)](../transcripts/2026/195-i-tested-astra-6-2-vs-fable-5-2-vs-gemini-4-full-breakdown.md) | Peter Yang | 2026-11-18 |
 | 196 | [I Tested Gemini 4 Neon vs Claude Opus 5.5 (Full Breakdown)](../transcripts/2026/196-i-tested-gemini-4-neon-vs-claude-opus-5-5-full-breakdown.md) | Peter Yang | 2026-11-19 |
+| 202 | [Nano Banana 3 is Here: Everything You Need to Know in 9 Minutes](../transcripts/2026/202-nano-banana-3-is-here-everything-you-need-to-know-in-9-minutes.md) | Peter Yang | 2026-12-08 |

@@ -1,6 +1,6 @@
 # AI Tools
 
-88 episodes
+91 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -92,3 +92,6 @@
 | 197 | [What Should Engineers Do When AI Writes All the Code | Charles Lamanna (EVP Microsoft)](../transcripts/2026/197-what-should-engineers-do-when-ai-writes-all-the-code-charles-lamanna-evp.md) | Charles Lamanna | 2026-11-22 |
 | 198 | [Learn 95% of Google Antigravity in 17 Minutes (with Gemini 4 Neon)](../transcripts/2026/198-learn-95-of-google-antigravity-in-17-minutes-with-gemini-4-neon.md) | Peter Yang | 2026-11-24 |
 | 200 | [Full Tutorial: Build Your Own Claude Apps in 16 Minutes (6 Real Examples)](../transcripts/2026/200-full-tutorial-build-your-own-claude-apps-in-16-minutes-6-real-examples.md) | Peter Yang | 2026-11-30 |
+| 201 | [How I Built the Most AI-Pilled Company in the World | Jacob Sansbury](../transcripts/2026/201-how-i-built-the-most-ai-pilled-company-in-the-world-jacob-sansbury.md) | Jacob Sansbury | 2026-12-06 |
+| 202 | [Nano Banana 3 is Here: Everything You Need to Know in 9 Minutes](../transcripts/2026/202-nano-banana-3-is-here-everything-you-need-to-know-in-9-minutes.md) | Peter Yang | 2026-12-08 |
+| 203 | [Claude Explore and Profiles Are Here! Everything You Need to Know in 20 Min](../transcripts/2026/203-claude-explore-and-profiles-are-here-everything-you-need-to-know-in-20-min.md) | Peter Yang | 2026-12-09 |
