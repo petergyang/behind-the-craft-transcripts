@@ -1,6 +1,6 @@
 # Gaming
 
-9 episodes
+11 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -13,3 +13,5 @@
 | 166 | [GPT 6 Astra is the Best Model for Building Games (4 Real Examples)](../transcripts/2026/166-gpt-6-astra-is-the-best-model-for-building-games-4-real-examples.md) | Peter Yang | 2026-09-05 |
 | 187 | [Google Genie 4 + Gemini Is Insane: Let’s Build 5 AI Worlds Live](../transcripts/2026/187-google-genie-4-gemini-is-insane-lets-build-5-ai-worlds-live.md) | Peter Yang | 2026-10-28 |
 | 201 | [How I Built the Most AI-Pilled Company in the World | Jacob Sansbury](../transcripts/2026/201-how-i-built-the-most-ai-pilled-company-in-the-world-jacob-sansbury.md) | Jacob Sansbury | 2026-12-06 |
+| 204 | [I Tested GPT-6.3 Astra vs Gemini 4 Neon (Full Breakdown Across 5 Use Cases)](../transcripts/2026/204-i-tested-gpt-6-3-astra-vs-gemini-4-neon-full-breakdown-across-5-use-cases.md) | Peter Yang | 2026-12-12 |
+| 206 | [ChatGPT Skydive Is Blowing My Mind (It Can Play Video Games for You)](../transcripts/2026/206-chatgpt-skydive-is-blowing-my-mind-it-can-play-video-games-for-you.md) | Peter Yang | 2026-12-14 |

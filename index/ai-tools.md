@@ -1,6 +1,6 @@
 # AI Tools
 
-91 episodes
+92 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -95,3 +95,4 @@
 | 201 | [How I Built the Most AI-Pilled Company in the World | Jacob Sansbury](../transcripts/2026/201-how-i-built-the-most-ai-pilled-company-in-the-world-jacob-sansbury.md) | Jacob Sansbury | 2026-12-06 |
 | 202 | [Nano Banana 3 is Here: Everything You Need to Know in 9 Minutes](../transcripts/2026/202-nano-banana-3-is-here-everything-you-need-to-know-in-9-minutes.md) | Peter Yang | 2026-12-08 |
 | 203 | [Claude Explore and Profiles Are Here! Everything You Need to Know in 20 Min](../transcripts/2026/203-claude-explore-and-profiles-are-here-everything-you-need-to-know-in-20-min.md) | Peter Yang | 2026-12-09 |
+| 204 | [I Tested GPT-6.3 Astra vs Gemini 4 Neon (Full Breakdown Across 5 Use Cases)](../transcripts/2026/204-i-tested-gpt-6-3-astra-vs-gemini-4-neon-full-breakdown-across-5-use-cases.md) | Peter Yang | 2026-12-12 |

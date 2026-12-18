@@ -1,6 +1,6 @@
 # Metrics
 
-16 episodes
+17 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -20,3 +20,4 @@
 | 180 | [Grok Bot Just Got a Massive Upgrade (It’s Scary Good)](../transcripts/2026/180-grok-bot-just-got-a-massive-upgrade-its-scary-good.md) | Peter Yang | 2026-10-12 |
 | 195 | [I Tested Astra 6.2 vs Fable 5.2 vs Gemini 4 (Full Breakdown)](../transcripts/2026/195-i-tested-astra-6-2-vs-fable-5-2-vs-gemini-4-full-breakdown.md) | Peter Yang | 2026-11-18 |
 | 201 | [How I Built the Most AI-Pilled Company in the World | Jacob Sansbury](../transcripts/2026/201-how-i-built-the-most-ai-pilled-company-in-the-world-jacob-sansbury.md) | Jacob Sansbury | 2026-12-06 |
+| 206 | [ChatGPT Skydive Is Blowing My Mind (It Can Play Video Games for You)](../transcripts/2026/206-chatgpt-skydive-is-blowing-my-mind-it-can-play-video-games-for-you.md) | Peter Yang | 2026-12-14 |

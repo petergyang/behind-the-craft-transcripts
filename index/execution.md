@@ -1,6 +1,6 @@
 # Execution
 
-87 episodes
+90 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -91,3 +91,6 @@
 | 200 | [Full Tutorial: Build Your Own Claude Apps in 16 Minutes (6 Real Examples)](../transcripts/2026/200-full-tutorial-build-your-own-claude-apps-in-16-minutes-6-real-examples.md) | Peter Yang | 2026-11-30 |
 | 202 | [Nano Banana 3 is Here: Everything You Need to Know in 9 Minutes](../transcripts/2026/202-nano-banana-3-is-here-everything-you-need-to-know-in-9-minutes.md) | Peter Yang | 2026-12-08 |
 | 203 | [Claude Explore and Profiles Are Here! Everything You Need to Know in 20 Min](../transcripts/2026/203-claude-explore-and-profiles-are-here-everything-you-need-to-know-in-20-min.md) | Peter Yang | 2026-12-09 |
+| 204 | [I Tested GPT-6.3 Astra vs Gemini 4 Neon (Full Breakdown Across 5 Use Cases)](../transcripts/2026/204-i-tested-gpt-6-3-astra-vs-gemini-4-neon-full-breakdown-across-5-use-cases.md) | Peter Yang | 2026-12-12 |
+| 205 | [Linear CEO on Why Software Factories Miss the Point | Karri Saarinen](../transcripts/2026/205-linear-ceo-on-why-software-factories-miss-the-point-karri-saarinen.md) | Karri Saarinen | 2026-12-13 |
+| 206 | [ChatGPT Skydive Is Blowing My Mind (It Can Play Video Games for You)](../transcripts/2026/206-chatgpt-skydive-is-blowing-my-mind-it-can-play-video-games-for-you.md) | Peter Yang | 2026-12-14 |
