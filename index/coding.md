@@ -1,6 +1,6 @@
 # Coding
 
-73 episodes
+75 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -77,3 +77,5 @@
 | 179 | [The 4-Step Agentic Engineering Workflow I Use to Ship Real Apps | Ras Mic](../transcripts/2026/179-the-4-step-agentic-engineering-workflow-i-use-to-ship-real-apps-ras-mic.md) | Ras Mic | 2026-10-11 |
 | 196 | [I Tested Gemini 4 Neon vs Claude Opus 5.5 (Full Breakdown)](../transcripts/2026/196-i-tested-gemini-4-neon-vs-claude-opus-5-5-full-breakdown.md) | Peter Yang | 2026-11-19 |
 | 199 | [Inside Snowflake's 2,500-Engineer AI Software Factory | Vivek Raghunathan](../transcripts/2026/199-inside-snowflakes-2-500-engineer-ai-software-factory-vivek-raghunathan.md) | Vivek Raghunathan | 2026-11-29 |
+| 208 | [I Tested Opus 5.6 (Full Breakdown vs Astra-6.3 & Gemini 4 Neon)](../transcripts/2026/208-i-tested-opus-5-6-full-breakdown-vs-astra-6-3-gemini-4-neon.md) | Peter Yang | 2026-12-21 |
+| 209 | [Learn 95% of Claude Code in 30 Minutes (Updated for Opus 5.6)](../transcripts/2026/209-learn-95-of-claude-code-in-30-minutes-updated-for-opus-5-6.md) | Peter Yang | 2026-12-23 |

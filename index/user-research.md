@@ -1,6 +1,6 @@
 # User Research
 
-13 episodes
+14 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -17,3 +17,4 @@
 | 125 | [Claude Cowork Tutorial from Cowork's Design Lead (40 Min) | Jenny Wen](../transcripts/2026/125-claude-cowork-tutorial-from-coworks-design-lead-40-min-jenny-wen.md) | Jenny Wen | 2026-03-29 |
 | 148 | [Inside Anthropic’s Bet on Claude Agents that Work While You Sleep | Jess Yan](../transcripts/2026/148-inside-anthropics-bet-on-claude-agents-that-work-while-you-sleep-jess-yan.md) | Jess Yan | 2026-06-28 |
 | 162 | [How to Build Better AI Evals with Claude Code in 5 Steps | Shreya & Hamel](../transcripts/2026/162-how-to-build-better-ai-evals-with-claude-code-in-5-steps-shreya-hamel.md) | Shreya & Hamel | 2026-08-23 |
+| 207 | [I Lead Claude Duet. Here Are My 10 Favorite Use Cases | Karan Ahuja](../transcripts/2026/207-i-lead-claude-duet-here-are-my-10-favorite-use-cases-karan-ahuja.md) | Karan Ahuja | 2026-12-20 |

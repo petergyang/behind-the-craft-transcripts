@@ -1,6 +1,6 @@
 # Pricing
 
-18 episodes
+19 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -22,3 +22,4 @@
 | 184 | [Claude Duet Is Here! (Better than Grok Bot?)](../transcripts/2026/184-claude-duet-is-here-better-than-grok-bot.md) | Peter Yang | 2026-10-21 |
 | 189 | [This New Grok Bot Feature Just Saved Me $500 a Year (Seriously)](../transcripts/2026/189-this-new-grok-bot-feature-just-saved-me-500-a-year-seriously.md) | Peter Yang | 2026-11-03 |
 | 206 | [ChatGPT Skydive Is Blowing My Mind (It Can Play Video Games for You)](../transcripts/2026/206-chatgpt-skydive-is-blowing-my-mind-it-can-play-video-games-for-you.md) | Peter Yang | 2026-12-14 |
+| 208 | [I Tested Opus 5.6 (Full Breakdown vs Astra-6.3 & Gemini 4 Neon)](../transcripts/2026/208-i-tested-opus-5-6-full-breakdown-vs-astra-6-3-gemini-4-neon.md) | Peter Yang | 2026-12-21 |

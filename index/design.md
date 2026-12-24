@@ -1,6 +1,6 @@
 # Design
 
-45 episodes
+46 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -49,3 +49,4 @@
 | 195 | [I Tested Astra 6.2 vs Fable 5.2 vs Gemini 4 (Full Breakdown)](../transcripts/2026/195-i-tested-astra-6-2-vs-fable-5-2-vs-gemini-4-full-breakdown.md) | Peter Yang | 2026-11-18 |
 | 197 | [What Should Engineers Do When AI Writes All the Code | Charles Lamanna (EVP Microsoft)](../transcripts/2026/197-what-should-engineers-do-when-ai-writes-all-the-code-charles-lamanna-evp.md) | Charles Lamanna | 2026-11-22 |
 | 205 | [Linear CEO on Why Software Factories Miss the Point | Karri Saarinen](../transcripts/2026/205-linear-ceo-on-why-software-factories-miss-the-point-karri-saarinen.md) | Karri Saarinen | 2026-12-13 |
+| 209 | [Learn 95% of Claude Code in 30 Minutes (Updated for Opus 5.6)](../transcripts/2026/209-learn-95-of-claude-code-in-30-minutes-updated-for-opus-5-6.md) | Peter Yang | 2026-12-23 |

@@ -1,6 +1,6 @@
 # Culture
 
-49 episodes
+50 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -53,3 +53,4 @@
 | 188 | [Gemini 4 Changed How Google Builds Products | Jaclyn Konzelmann](../transcripts/2026/188-gemini-4-changed-how-google-builds-products-jaclyn-konzelmann.md) | Jaclyn Konzelmann | 2026-11-01 |
 | 191 | [OpenAI VP: How AI Changed My Family’s Fight Against Cancer | Ashley Alexander](../transcripts/2026/191-openai-vp-how-ai-changed-my-familys-fight-against-cancer-ashley-alexander.md) | Ashley Alexander | 2026-11-08 |
 | 197 | [What Should Engineers Do When AI Writes All the Code | Charles Lamanna (EVP Microsoft)](../transcripts/2026/197-what-should-engineers-do-when-ai-writes-all-the-code-charles-lamanna-evp.md) | Charles Lamanna | 2026-11-22 |
+| 207 | [I Lead Claude Duet. Here Are My 10 Favorite Use Cases | Karan Ahuja](../transcripts/2026/207-i-lead-claude-duet-here-are-my-10-favorite-use-cases-karan-ahuja.md) | Karan Ahuja | 2026-12-20 |

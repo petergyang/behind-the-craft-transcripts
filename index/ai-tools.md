@@ -1,6 +1,6 @@
 # AI Tools
 
-92 episodes
+94 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -96,3 +96,5 @@
 | 202 | [Nano Banana 3 is Here: Everything You Need to Know in 9 Minutes](../transcripts/2026/202-nano-banana-3-is-here-everything-you-need-to-know-in-9-minutes.md) | Peter Yang | 2026-12-08 |
 | 203 | [Claude Explore and Profiles Are Here! Everything You Need to Know in 20 Min](../transcripts/2026/203-claude-explore-and-profiles-are-here-everything-you-need-to-know-in-20-min.md) | Peter Yang | 2026-12-09 |
 | 204 | [I Tested GPT-6.3 Astra vs Gemini 4 Neon (Full Breakdown Across 5 Use Cases)](../transcripts/2026/204-i-tested-gpt-6-3-astra-vs-gemini-4-neon-full-breakdown-across-5-use-cases.md) | Peter Yang | 2026-12-12 |
+| 208 | [I Tested Opus 5.6 (Full Breakdown vs Astra-6.3 & Gemini 4 Neon)](../transcripts/2026/208-i-tested-opus-5-6-full-breakdown-vs-astra-6-3-gemini-4-neon.md) | Peter Yang | 2026-12-21 |
+| 209 | [Learn 95% of Claude Code in 30 Minutes (Updated for Opus 5.6)](../transcripts/2026/209-learn-95-of-claude-code-in-30-minutes-updated-for-opus-5-6.md) | Peter Yang | 2026-12-23 |

@@ -1,6 +1,6 @@
 # Leadership
 
-130 episodes
+133 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -134,3 +134,6 @@
 | 200 | [Full Tutorial: Build Your Own Claude Apps in 16 Minutes (6 Real Examples)](../transcripts/2026/200-full-tutorial-build-your-own-claude-apps-in-16-minutes-6-real-examples.md) | Peter Yang | 2026-11-30 |
 | 203 | [Claude Explore and Profiles Are Here! Everything You Need to Know in 20 Min](../transcripts/2026/203-claude-explore-and-profiles-are-here-everything-you-need-to-know-in-20-min.md) | Peter Yang | 2026-12-09 |
 | 205 | [Linear CEO on Why Software Factories Miss the Point | Karri Saarinen](../transcripts/2026/205-linear-ceo-on-why-software-factories-miss-the-point-karri-saarinen.md) | Karri Saarinen | 2026-12-13 |
+| 207 | [I Lead Claude Duet. Here Are My 10 Favorite Use Cases | Karan Ahuja](../transcripts/2026/207-i-lead-claude-duet-here-are-my-10-favorite-use-cases-karan-ahuja.md) | Karan Ahuja | 2026-12-20 |
+| 208 | [I Tested Opus 5.6 (Full Breakdown vs Astra-6.3 & Gemini 4 Neon)](../transcripts/2026/208-i-tested-opus-5-6-full-breakdown-vs-astra-6-3-gemini-4-neon.md) | Peter Yang | 2026-12-21 |
+| 209 | [Learn 95% of Claude Code in 30 Minutes (Updated for Opus 5.6)](../transcripts/2026/209-learn-95-of-claude-code-in-30-minutes-updated-for-opus-5-6.md) | Peter Yang | 2026-12-23 |

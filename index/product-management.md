@@ -1,6 +1,6 @@
 # Product Management
 
-92 episodes
+93 episodes
 
 | # | Episode | Guest | Date |
 |---|---------|-------|------|
@@ -96,3 +96,4 @@
 | 199 | [Inside Snowflake's 2,500-Engineer AI Software Factory | Vivek Raghunathan](../transcripts/2026/199-inside-snowflakes-2-500-engineer-ai-software-factory-vivek-raghunathan.md) | Vivek Raghunathan | 2026-11-29 |
 | 200 | [Full Tutorial: Build Your Own Claude Apps in 16 Minutes (6 Real Examples)](../transcripts/2026/200-full-tutorial-build-your-own-claude-apps-in-16-minutes-6-real-examples.md) | Peter Yang | 2026-11-30 |
 | 205 | [Linear CEO on Why Software Factories Miss the Point | Karri Saarinen](../transcripts/2026/205-linear-ceo-on-why-software-factories-miss-the-point-karri-saarinen.md) | Karri Saarinen | 2026-12-13 |
+| 207 | [I Lead Claude Duet. Here Are My 10 Favorite Use Cases | Karan Ahuja](../transcripts/2026/207-i-lead-claude-duet-here-are-my-10-favorite-use-cases-karan-ahuja.md) | Karan Ahuja | 2026-12-20 |
