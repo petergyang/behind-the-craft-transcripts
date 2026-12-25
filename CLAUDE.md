@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 ## Repository overview
-Behind the Craft is a collection of 116 podcast/YouTube transcript files from Peter Yang's "Behind the Craft" channel, covering product management, AI, career growth, and leadership.
+Behind the Craft is a growing collection of 209+ podcast/YouTube transcript files from Peter Yang's "Behind the Craft" channel, covering product management, AI, career growth, and leadership.
 
 ## Structure
 - `transcripts/YYYY/*.md` — Episode transcripts with YAML frontmatter (title, guest, date, URL, keywords)
@@ -9,7 +9,7 @@ Behind the Craft is a collection of 116 podcast/YouTube transcript files from Pe
 - `scripts/` — Maintenance scripts
 
 ## Key conventions
-- Transcripts are numbered sequentially (001–116) and organized by year (2024, 2025, 2026)
+- Transcripts are numbered sequentially (`001` onward) and organized by year (2024, 2025, 2026+)
 - Each transcript has YAML frontmatter with: title, guest, publish_date, youtube_url, channel, keywords
 - Solo episodes (no `|` in title) have `guest: Peter Yang`
 - Keywords are drawn from a fixed topic taxonomy defined in `scripts/add_frontmatter.py`

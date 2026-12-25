@@ -8,36 +8,11 @@ and auto-generated keywords.
 
 from __future__ import annotations
 
-import os
 import re
-import math
-from collections import Counter
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 TRANSCRIPTS_DIR = REPO_ROOT / "transcripts"
-
-# Common English stop words + filler words common in transcripts
-STOP_WORDS = set("""
-a about above after again against all am an and any are aren't as at be because
-been before being below between both but by can't cannot could couldn't did
-didn't do does doesn't doing don't down during each few for from further get got
-had hadn't has hasn't have haven't having he he'd he'll he's her here here's
-hers herself him himself his how how's i i'd i'll i'm i've if in into is isn't
-it it's its itself let's me more most mustn't my myself no nor not of off on
-once only or other ought our ours ourselves out over own same shan't she she'd
-she'll she's should shouldn't so some such than that that's the their theirs
-them themselves then there there's these they they'd they'll they're they've
-this those through to too under until up very was wasn't we we'd we'll we're
-we've were weren't what what's when when's where where's which while who who's
-whom why why's with won't would wouldn't you you'd you'll you're you've your
-yours yourself yourselves
-actually also always another anything around back basically because being come
-could even every everyone everything first going gonna got great guys had just
-kind know like literally look lot make many maybe mean much need new now okay one
-people pretty really right said say see something sort still sure tell thank
-thing think time trying use want way well went will work would yeah yes
-""".split())
 
 # Topic keyword mapping: canonical keyword -> related terms found in text
 TOPIC_KEYWORDS = {
@@ -139,7 +114,7 @@ def extract_keywords(title: str, body: str, max_keywords: int = 5) -> list[str]:
     for keyword, terms in TOPIC_KEYWORDS.items():
         score = 0
         for term in terms:
-            count = text.count(term.lower())
+            count = len(re.findall(rf"\b{re.escape(term.lower())}\b", text))
             if count > 0:
                 # Weight by term specificity (longer terms = more specific)
                 weight = len(term.split())

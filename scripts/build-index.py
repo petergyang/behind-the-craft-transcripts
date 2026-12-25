@@ -83,8 +83,8 @@ def build_topic_file(topic: str, episodes: list[dict]) -> str:
 
     for ep in sorted(episodes, key=lambda e: e.get("publish_date", "")):
         num = ep["number"]
-        title = ep.get("title", "")
-        guest = ep.get("guest", "")
+        title = ep.get("title", "").replace("|", r"\|")
+        guest = ep.get("guest", "").replace("|", r"\|")
         date = ep.get("publish_date", "")
         rel_path = ep["rel_path"]
         lines.append(f"| {num} | [{title}](../{rel_path}) | {guest} | {date} |")
